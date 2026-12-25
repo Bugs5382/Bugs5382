@@ -89,15 +89,3 @@ welcome on any of the repos below.
 
 - [golic](https://github.com/Bugs5382/golic): injects license headers into source files, and checks them in CI.
 - [project-learning-lessons](https://github.com/Bugs5382/project-learning-lessons): the code from my lessons and videos, free to reuse.
-
-## 🏢 Organizations
-
-- [the-rabbit-hole-tech](https://github.com/the-rabbit-hole-tech): my company, behind the products below. Its home is [therabbithole.com](https://therabbithole.com).
-- [CryptOS-PKI](https://github.com/CryptOS-PKI): an immutable, API-driven PKI operating system. It applies the Talos Linux approach to certificate authorities: no SSH, no shell, mTLS gRPC only, and CA keys sealed in the TPM.
-- [Sneakers-PAM](https://github.com/Sneakers-PAM): open-source privileged access management. It covers a credential vault, rotation, approvals, SSH brokering and an appliance.
-- [Steward-GRC](https://github.com/Steward-GRC): open-source governance, risk and compliance. It covers policies and procedures, approval workflows, acknowledgements and a hash-chained audit trail, with its [product site](https://github.com/Steward-GRC/website).
-
-**Commercial products:**
-
-- [Brigade-ITSM](https://github.com/Brigade-ITSM): IT service management. In development.
-- [VitalsDA](https://github.com/VitalsDA): healthcare software. Not yet released.

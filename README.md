@@ -57,12 +57,10 @@ welcome on any of the repos below.
 - [node-oxlint-config](https://github.com/Bugs5382/node-oxlint-config): the shared Oxlint and oxfmt configs used across my Node projects.
 - [node-astronomy](https://github.com/Bugs5382/node-astronomy): astronomy data for the sun, moon and planets as an npm package.
 - [node-koenig-editor](https://github.com/Bugs5382/node-koenig-editor): Ghost's Koenig editor on Lexical and React as an npm package, with optional Yjs collaboration.
-- [saga-flow-designer](https://github.com/Bugs5382/saga-flow-designer): React components for viewing and editing saga-orchestration workflows and runs.
 
 ## ☸️ Helm and Kubernetes
 
 - [helm-postgres-ha](https://github.com/Bugs5382/helm-postgres-ha): a highly available PostgreSQL chart with streaming replication, lease-based failover with fencing, WAL-G backup and restore, and PgBouncer.
-- [helm-gitlab](https://github.com/Bugs5382/helm-gitlab): a self-hosted GitLab chart that brings its own PostgreSQL HA, Valkey, SeaweedFS and Traefik.
 - [helm-technitium-chart](https://github.com/Bugs5382/helm-technitium-chart): run the Technitium DNS server on Kubernetes.
 - [external-dns-technitium-webhook](https://github.com/Bugs5382/external-dns-technitium-webhook): a Technitium provider for ExternalDNS.
 
@@ -74,16 +72,9 @@ welcome on any of the repos below.
 
 ## 🧠 Claude
 
-### Status line
-
-- [claude-code-statusline-usage](https://github.com/Bugs5382/claude-code-statusline-usage): a Claude Code status line that shows plan usage (session and weekly) and saves it for scripts to read.
-
 ### Handoff
 
 - [claude-handoff-web](https://github.com/Bugs5382/claude-handoff-web): a small, self-updating review and sign-off site for handing work to a person, with live updates, Yes/No/Changes reviews and checklists.
-
-### Sessions
-
 
 ## 🛠 Tools
 

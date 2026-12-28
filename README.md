@@ -25,8 +25,11 @@ welcome on any of the repos below.
 - [go-apperr](https://github.com/Bugs5382/go-apperr): coded application errors with stable, reportable numeric codes and pluggable logging and tracing.
 - [go-authz](https://github.com/Bugs5382/go-authz): a small, dependency-free authorization engine with composable rules, RBAC and a responsibility matrix.
 - [go-buildinfo](https://github.com/Bugs5382/go-buildinfo): build version and commit for Go services, stamped with ldflags or read from VCS, and reported on the gRPC and HTTP health endpoints.
+- [go-card-shuffle](https://github.com/Bugs5382/go-card-shuffle): an unbiased card shuffler on a secure random source, with shoes and verifiable commit-and-reveal.
 - [go-certkit](https://github.com/Bugs5382/go-certkit): parse, inspect and convert X.509 certificate and key containers (PEM, DER, PKCS#12, PKCS#7, JKS).
+- [go-crossword](https://github.com/Bugs5382/go-crossword): a deterministic dense crossword generator.
 - [go-email](https://github.com/Bugs5382/go-email): a dependency-light email client with RFC 5322 envelopes, multipart rendering and middleware over a pluggable transport.
+- [go-fair-draw](https://github.com/Bugs5382/go-fair-draw): fair random draws for dice, wheels and reels, with self-tests and a record of each draw (in design).
 - [go-grpc-actor](https://github.com/Bugs5382/go-grpc-actor): carries the signed-in user and the act-as admin across gRPC service hops, trusted only from authenticated internal callers.
 - [go-log](https://github.com/Bugs5382/go-log): zerolog logging for Go services with OpenTelemetry trace correlation.
 - [go-mtls](https://github.com/Bugs5382/go-mtls): mutual TLS for Go gRPC and HTTP services: server and client configs that reload their certificates from files, with the matching grpc options.
